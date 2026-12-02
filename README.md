@@ -1,5 +1,7 @@
 # DPA Characterization
 
+[![Paper](https://img.shields.io/badge/Paper-SIGMETRICS%202027-blue)](https://doi.org/10.1145/3857364)
+
 Benchmarks and experiments for the DPA on NVIDIA BlueField-3, using the DOCA SDK and FlexIO.
 
 ## Compute and Thread Benchmarks
@@ -26,3 +28,22 @@ Under `launch-bench`, these projects measure launching and triggering latency fo
 
 - `dpa-launch-latency-bench` — DOCA DPA RPC, kernel launch and Event Handler
 - `dpa-flexio-launch-latency-bench` — FlexIO RPC and Event Handler
+
+
+## Citation
+
+If you use this repository or build upon our work in your research,
+please cite our paper:
+
+```bibtex
+@article{hu2026characterizingDPA,
+  author    = {Hu, Andong and Pearce, Roger and Gokhale, Maya and Peng, Ivy},
+  title     = {Characterizing and Modeling Data Path Accelerators:
+               What Computation and Data Movement Are Worth Offloading?},
+  journal   = {Proceedings of the ACM on Measurement and Analysis of Computing Systems},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3857364},
+  url       = {https://doi.org/10.1145/3857364}
+}
+```
